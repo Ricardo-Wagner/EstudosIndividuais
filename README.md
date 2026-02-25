@@ -15,7 +15,7 @@ source .venv/bin/activate
 
 ### Baixar pacotes
 ```
-pip isntall -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Execução
