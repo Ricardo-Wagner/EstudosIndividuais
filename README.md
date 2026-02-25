@@ -26,5 +26,5 @@ streamlit run app.py
 ```
 
 - Dar ctrl + click na Local URL mostrada no terminal;
-- Abrir a aba no firefox;
+- Abrir a aba no navegador;
 - Escolher os 2 times e aguardar o resultado.
