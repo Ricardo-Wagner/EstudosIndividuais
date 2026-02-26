@@ -53,6 +53,7 @@ if st.button("Buscar"):
         else:
             contador = 0
             jogos_2026 = 0
+            jogos_2026_a = []
 
             for p in todos_jogos:
                 if str(p['PlayerWin']).lower() == 'yes':
@@ -60,6 +61,7 @@ if st.button("Buscar"):
 
                 if p['Data'].startswith("2026"):
                     jogos_2026 += 1
+                    jogos_2026_a.append(p)
 
             total = len(todos_jogos)
             winrate = contador / total * 100 if total else 0
@@ -67,5 +69,9 @@ if st.button("Buscar"):
             st.success(f"Total de jogos: {total}")
             st.metric("Win Rate Geral", f"{winrate:.2f}%")
             st.info(f"Jogos em 2026: {jogos_2026}")
+            st.write("Resultados jogos 2026:")
+            for j in jogos_2026_a:
+                resultado = "Sim" if str(j['PlayerWin']).lower() == "yes" else "Não"
+                st.write(f"{j['Data']}: Ganhou: {resultado}")
     else:
         st.warning("Preencha jogador e campeão.")
